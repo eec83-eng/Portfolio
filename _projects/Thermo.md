@@ -36,3 +36,14 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 In an actual automobile, the condenser temperature is influenced by ambient temperature,
 condenser airflow, and heat-rejection rate. Holding it fixed here isolates the effects of changing
 refrigerant.
+
+**3. R-134a baseline: supplied operating conditions and results**
+
+![Saturation pressures]({{ "/assets/images/Sat_Pres.png" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+
+*R-134a state properties*
+State 1 is saturated vapor at 5 ◦C. State 3 is saturated liquid at 50 ◦C. The property values
+are:
+
+
+![State Properties]({{ "/assets/images/R-134a_state_properties.png" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
