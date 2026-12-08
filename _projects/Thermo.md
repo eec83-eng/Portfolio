@@ -136,6 +136,7 @@ There is an increase by 33.6%
 
 <ins>*2. How much does the compressor inlet volumetric flow rate change (in percent)?*</ins>
 ![D2]({{ "/assets/images/D2.png" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+Answer: 14.8%
 
 <ins>*3. If compressor speed and volumetric efficiency remain unchanged, what change in compressor displacement would be required to maintain the same cooling capacity?*</ins>
 ![D3]({{ "/assets/images/D3.png" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
