@@ -18,7 +18,7 @@ I am studying mechanical engineering and am looking for an summer internship to 
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  Graduation: May, 2029
 
 - **Laurel Ridge Community College**  
   *General Studies - Associate of Science*  
