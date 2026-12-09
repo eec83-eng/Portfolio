@@ -13,7 +13,7 @@ imagealt: Photograph of a Virginia bridge orriginally constructed in 1878 and re
 
 > **Iron Pratt through-truss bridge** Originally constructed in 1878 and rehabilitated, photographed in 2026.
 
-[Open my spreadsheet](https://docs.google.com/spreadsheets/d/1-VX4RXwzvqq9pgD5BJHzistPBCR94Fgr1MSAD4w81vg/edit?gid=492320380#gid=492320380){:target="_blank" rel="noopener noreferrer"}
+[Open my spreadsheet](https://docs.google.com/spreadsheets/d/1S2-D6FhqxWQRfG_tPU4vUzDdzyYUv9euNTLYrjy0DdY/edit?gid=0#gid=0){:target="_blank" rel="noopener noreferrer"}
 
 **Inital Thought Process**
 
